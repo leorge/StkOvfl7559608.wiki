@@ -4,7 +4,7 @@ The median-of-three is not used to calculate a median value,
 but used to choose an element as a pivot.  
 
 Your final question is a bit vague because the randomization is not opposed to the median of three:
-We can choose the median of three **randomly**.
+We can choose the median of three randomly.
 For example, we can choose the first element in a range [0, N/2) **randomly**,
 and choose others in the distance of N/4 elements,
 thus the second element is chosen in a range [N/4, 3N/4),
