@@ -25,11 +25,9 @@ Data -
 Spreadsheet -
 
 [qsort_first()](https://github.com/leorge/qmisort/blob/master/qsort_first.c)
-: Conventional quicksort called by the -f option.
-A pivot is the first element.  
+: A pivot is the first element.  
 [qsort_med3()](https://github.com/leorge/qmisort/blob/master/qsort_med3.c)
-: Conventional quicksort called by the -3 option.
-A pivot is the median of first, middle and last elements when N\<32,
+: A pivot is the median of first, middle and last elements when N\<32,
 and otherwise the middle element.  
 
 qsort_med3() is faster than qsort_first()
