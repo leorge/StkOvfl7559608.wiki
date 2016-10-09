@@ -31,7 +31,7 @@ Spreadsheet -
 and otherwise the middle element.  
 
 qsort_med3() is faster than qsort_first()
-because the pivots in qsort_med3() is better than that in qsort_first().
+because the pivots in qsort_med3() is better than that qsort_first().
 
 <!-- Too long 
 The following table exhibits the rate of division in N of partitioning.  
