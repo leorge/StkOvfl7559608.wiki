@@ -28,7 +28,7 @@ qsort_first() : Conventional quicksort called by the -f option.
 A pivot is the first element.  
 qsort_med3() : Conventional quicksort called by the -3 option.
 A pivot is the median of first, middle and last elements when N\<32,
-otherwise the middle element.  
+and otherwise the middle element.  
 
 qsort_med3() is faster than qsort_first()
 because the pivots in qsort_med3() is better than that in qsort_first().
