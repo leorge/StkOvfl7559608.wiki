@@ -10,7 +10,7 @@ and choose others in the distance of N/4 elements,
 thus the second element is chosen in a range [N/4, 3N/4),
 and the last element in a range [N/2, N).  
 Therefore I have to answer two questions:
-Why the median-of-three is better than the single element
+Why the median-of-three is better than the single element,
 and what is the advantage/disadvantage of randomization?
 
 The first answer is that the median of three is more **efficient** than the single element.  
