@@ -1,6 +1,7 @@
 Welcome to the StkOvfl7559608 wiki!
 
-The median-of-three is not used to calculate a median value,
+The answer of your main question is that
+the median-of-three is not used to calculate a median value,
 but used to choose an element as a pivot.  
 
 Your final question is a bit vague because the randomization is not opposed to the median of three
