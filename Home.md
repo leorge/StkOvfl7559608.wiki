@@ -10,7 +10,7 @@ For example, we can choose the first element at **random** in a range [0, N/2),
 and choose others in the distance of N/4 elements,
 thus the second element is chosen in a range [N/4, 3N/4),
 and the last element in a range [N/2, N).  
-Therefore I have to answer of two questions:
+Therefore I have to answer two questions:
 Why the median-of-three is better than the single element,
 and what is the advantage/disadvantage of randomization?
 
